@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Duda 💖</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="chuva-coracoes"></div>
+
+    <!-- Tela 1 -->
+    <!-- Tela 1 -->
+<div class="tela ativa" id="tela1">
+
+    <img src="emoji_pidão-removebg-preview.png" class="emoji-topo">
+
+    <h1>💖 Você aceitaria sair comigo, Duda? 💖</h1>
+
+        <button onclick="irParaTela(3)">
+    Sim 🌸
+</button>
+
+            <button onclick="irParaTela(2)">
+                Não 😔
+            </button>
+        </div>
+    </div>
+
+    <!-- Tela 2 -->
+    <!-- Tela 2 -->
+<div class="tela" id="tela2">
+
+    <img src="emoji_triste_2-removebg-preview.png" class="emoji-topo">
+
+    <h1>Tem certeza?</h1>
+
+    <div class="botoes">
+            <button onclick="irParaTela(3)">
+                Na verdade, eu quero sim 💖
+            </button>
+
+            <button onclick="irParaTela(3)">
+                Na verdade, eu quero sim 💖
+            </button>
+        </div>
+    </div>
+
+    <!-- Tela 3 -->
+    <!-- Tela 3 -->
+<div class="tela" id="tela3">
+
+    <img src="imagem_feliz_tela_3-removebg-preview.png" class="emoji-topo">
+
+    <h1>Em que dia você estaria disponível?</h1>
+
+    <input type="date" id="data">
+    <p id="erroData" class="erro"></p>
+    <input type="time" id="horario">
+    <p id="erroHorario" class="erro"></p>
+
+    <button onclick="validarDataHorario()">
+    Continuar ✨
+</button>
+</div>
+
+    <!-- Tela 4 -->
+    <!-- Tela 4 -->
+<div class="tela" id="tela4">
+
+    <img src="emoji_de_dúvida_tela_4-removebg-preview.png" class="emoji-topo">
+
+    <h1>O que você gostaria de fazer?</h1>
+
+    <div class="botoes">
+        <button onclick="escolherSorvete()">
+            🍦<br>
+            Comer sorvete
+        </button>
+
+        <button onclick="escolherOutraIdeia()">
+            ❓<br>
+            Tenho outra ideia
+        </button>
+    </div>
+</div>
+
+    <!-- Tela 5 -->
+    <!-- Tela 5 -->
+<div class="tela" id="tela5">
+
+    <img src="emoji_feliz_tela_5-removebg-preview.png" class="emoji-topo">
+
+    <h1>Qual seria sua ideia?</h1>
+
+    <textarea
+        id="ideia"
+        placeholder="Escreva aqui..."
+    ></textarea>
+
+    <button onclick="irParaTela(6)">
+        Enviar 💌
+    </button>
+</div>
+
+    <!-- Tela 6 -->
+    <!-- Tela 6 -->
+<div class="tela" id="tela6">
+
+    <img src="emoji_contente_tela_6-removebg-preview.png" class="emoji-topo">
+
+    <h1>Muiito Obrigado💖</h1>
+
+    <h2>Quando pensei nisso achei genial...🙄</h2>
+
+    <button id="btnEnviar" onclick="enviarWhatsApp()">
+    😍marcar o meu melhor encontro😍
+</button>
+
+</div>
+    <script src="script.js"></script>
+
+</body>
+</html>

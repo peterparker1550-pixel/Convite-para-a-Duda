@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffd6e7, #fff0f6);
+    overflow: hidden;
+}
+
+.tela {
+    display: none;
+    width: 90%;
+    max-width: 420px;
+    padding: 30px 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 24px;
+    box-shadow: 0 8px 30px rgba(255, 105, 180, 0.12);
+}
+
+.tela.ativa {
+    display: block;
+}
+
+h1 {
+    font-size: 1.6rem;
+    color: #b83280;
+    margin-bottom: 22px;
+    line-height: 1.4;
+}
+
+h2 {
+    font-size: 1.1rem;
+    color: #a64d79;
+    margin-bottom: 18px;
+    font-weight: 500;
+}
+
+.botoes {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    border-radius: 18px;
+    padding: 14px 18px;
+    min-width: 130px;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.55);
+    color: #a83279;
+    font-size: 1rem;
+    font-weight: 600;
+    box-shadow: 0 6px 18px rgba(168, 50, 121, 0.12);
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.75);
+}
+
+input,
+textarea {
+    width: 100%;
+    margin-bottom: 18px;
+    padding: 14px;
+    border: none;
+    border-radius: 16px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.65);
+    color: #7f245d;
+    font-size: 1rem;
+    box-shadow: 0 6px 18px rgba(168, 50, 121, 0.08);
+}
+
+textarea {
+    min-height: 120px;
+    resize: none;
+}.emoji-topo {
+    width: 160px;
+    height: auto;
+    margin-bottom: 15px;
+}#chuva-coracoes {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.coracao {
+    position: absolute;
+    font-size: 24px;
+    animation: cair 3s linear forwards;
+}
+
+@keyframes cair {
+    0% {
+        transform: translateY(-100px);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
